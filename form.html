@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration Form</title>
+</head>
+<body style="font-family: Arial; background: linear-gradient(135deg, #6a11cb, #2575fc); color: white;">
+
+  <h2 align="center">User Registration Form</h2>
+
+  <form style="background-color: rgba(0,0,0,0.6); padding: 25px; width: 50%; margin: auto; border-radius: 15px;">
+    <table cellspacing="10" align="center" style="color: white; width: 100%;">
+      <tr>
+        <td>First Name:</td>
+        <td><input type="text" name="fname" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>Last Name:</td>
+        <td><input type="text" name="lname" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>Phone No:</td>
+        <td><input type="tel" name="phone" maxlength="10" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>Gmail:</td>
+        <td><input type="email" name="email" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>Address:</td>
+        <td><input type="text" name="address" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>City:</td>
+        <td><input type="text" name="city" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>State:</td>
+        <td><input type="text" name="state" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>Pincode:</td>
+        <td><input type="text" name="pincode" maxlength="6" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>Aadhar No:</td>
+        <td><input type="text" name="aadhar" maxlength="12" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>PAN No:</td>
+        <td><input type="text" name="pan" maxlength="10" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>Gender:</td>
+        <td>
+          <input type="radio" name="gender" value="Male"> Male
+          <input type="radio" name="gender" value="Female"> Female
+          <input type="radio" name="gender" value="Other"> Other
+        </td>
+      </tr>
+      <tr>
+        <td>Date of Birth:</td>
+        <td><input type="date" name="dob" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>Hobbies:</td>
+        <td><input type="text" name="hobbies" placeholder="e.g. Reading, Sports" style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>User ID:</td>
+        <td><input type="text" name="userid" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>New Password:</td>
+        <td><input type="password" name="password" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr>
+        <td>Re-enter Password:</td>
+        <td><input type="password" name="repassword" required style="width: 95%; padding: 5px;"></td>
+      </tr>
+      <tr align="center">
+        <td colspan="2">
+          <input type="submit" value="Submit" style="background-color: #4CAF50; color: white; padding: 8px 20px; border: none; border-radius: 5px;">
+          <input type="reset" value="Cancel" style="background-color: #f44336; color: white; padding: 8px 20px; border: none; border-radius: 5px;">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+</html>
